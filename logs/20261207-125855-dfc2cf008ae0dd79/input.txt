@@ -1,0 +1,27 @@
+=== #1 ===
+banana
+ban
+=== #2 ===
+apple
+apl
+=== #3 ===
+ratatat
+rate
+=== #4 ===
+Banana
+BAN
+=== #5 ===
+hello
+xyz
+=== #6 ===
+letter
+tel
+=== #7 ===
+a
+abc
+=== #8 ===
+apple
+ple
+=== #9 ===
+banana
+xa
