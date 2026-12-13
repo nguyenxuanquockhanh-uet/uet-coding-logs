@@ -1,0 +1,5 @@
+t = tuple(map(int, input().split()))
+even_tuple = tuple(x for x in t if x % 2 == 0)
+odd_tuple = tuple(x for x in t if x % 2 != 0)
+print(even_tuple)
+print(odd_tuple)

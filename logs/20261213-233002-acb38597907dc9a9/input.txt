@@ -1,0 +1,15 @@
+=== #1 ===
+math 95 science 88 english 92 history 75
+90
+=== #2 ===
+apple 10 banana 20 orange 15
+5
+=== #3 ===
+a 10 b 20 c 30
+100
+=== #4 ===
+red 50 green 50 blue 60
+50
+=== #5 ===
+x -5 y -10 z -2
+-8

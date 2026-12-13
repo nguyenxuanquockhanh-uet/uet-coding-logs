@@ -1,0 +1,10 @@
+=== #1 ===
+apple banana apple
+=== #2 ===
+a b a a c
+=== #3 ===
+cat cat mouse dog dog cat bird
+=== #4 ===
+x y z x y z
+=== #5 ===
+1 2 2 1 3 1
