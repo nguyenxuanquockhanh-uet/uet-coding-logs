@@ -1,0 +1,6 @@
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-7y0_dywp\main.py", line 2, in <module>
+    ds2 = list(map(int,input().split()))
+                       ~~~~~^^
+EOFError: EOF when reading a line
