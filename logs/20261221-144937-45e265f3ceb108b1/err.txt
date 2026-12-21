@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-6xcqdi4b\main.py", line 8
+    print((x1,x2) "nam tren duong tron")  
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #2 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-nmlfdfth\main.py", line 8
+    print((x1,x2) "nam tren duong tron")  
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #3 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-401_geno\main.py", line 8
+    print((x1,x2) "nam tren duong tron")  
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #4 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-s3jgyyt1\main.py", line 8
+    print((x1,x2) "nam tren duong tron")  
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #5 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-i6z5bodg\main.py", line 8
+    print((x1,x2) "nam tren duong tron")  
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #6 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-nuo8n0o4\main.py", line 8
+    print((x1,x2) "nam tren duong tron")  
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #7 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-3ko9b3b7\main.py", line 8
+    print((x1,x2) "nam tren duong tron")  
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #8 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-tgr8v7za\main.py", line 8
+    print((x1,x2) "nam tren duong tron")  
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #9 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-l9n8z5q5\main.py", line 8
+    print((x1,x2) "nam tren duong tron")  
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #10 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-12f49p01\main.py", line 8
+    print((x1,x2) "nam tren duong tron")  
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?

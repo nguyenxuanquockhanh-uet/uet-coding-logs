@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-5n2ldnam\main.py", line 2, in <module>
+    f=(9/5)*c+32
+      ~~~~~^~
+TypeError: can't multiply sequence by non-int of type 'float'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-zb7vx3db\main.py", line 2, in <module>
+    f=(9/5)*c+32
+      ~~~~~^~
+TypeError: can't multiply sequence by non-int of type 'float'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-8ws61j62\main.py", line 2, in <module>
+    f=(9/5)*c+32
+      ~~~~~^~
+TypeError: can't multiply sequence by non-int of type 'float'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-88aebn89\main.py", line 2, in <module>
+    f=(9/5)*c+32
+      ~~~~~^~
+TypeError: can't multiply sequence by non-int of type 'float'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-h0dfwyo1\main.py", line 2, in <module>
+    f=(9/5)*c+32
+      ~~~~~^~
+TypeError: can't multiply sequence by non-int of type 'float'

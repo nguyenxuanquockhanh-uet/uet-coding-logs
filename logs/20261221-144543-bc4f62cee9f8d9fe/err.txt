@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-hk62j5n2\main.py", line 11
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #2 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-m5ctxbv9\main.py", line 11
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #3 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-ia8yru9k\main.py", line 11
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #4 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-cb5p74fo\main.py", line 11
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #5 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-__hcscm0\main.py", line 11
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #6 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-s2fug89n\main.py", line 11
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #7 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-fbz3zsyp\main.py", line 11
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #8 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-cyooluld\main.py", line 11
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #9 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-ano4s5y3\main.py", line 11
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #10 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-3zun720g\main.py", line 11
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?

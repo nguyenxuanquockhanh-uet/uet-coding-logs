@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-xcu1rpn0\main.py", line 8
+    print(x1, x2 "nam tren duong tron")  
+                 ^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-7kobhcz7\main.py", line 8
+    print(x1, x2 "nam tren duong tron")  
+                 ^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-813irq3c\main.py", line 8
+    print(x1, x2 "nam tren duong tron")  
+                 ^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-ng_5q0p0\main.py", line 8
+    print(x1, x2 "nam tren duong tron")  
+                 ^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-igbu70vv\main.py", line 8
+    print(x1, x2 "nam tren duong tron")  
+                 ^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-cearm01q\main.py", line 8
+    print(x1, x2 "nam tren duong tron")  
+                 ^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-2t02fpga\main.py", line 8
+    print(x1, x2 "nam tren duong tron")  
+                 ^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-n9a33fn_\main.py", line 8
+    print(x1, x2 "nam tren duong tron")  
+                 ^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-058s1lrm\main.py", line 8
+    print(x1, x2 "nam tren duong tron")  
+                 ^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-fdxficwe\main.py", line 8
+    print(x1, x2 "nam tren duong tron")  
+                 ^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax

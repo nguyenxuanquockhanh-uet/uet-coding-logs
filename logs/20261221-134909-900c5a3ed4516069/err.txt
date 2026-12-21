@@ -1,0 +1,50 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-qdux125y\main.py", line 5, in <module>
+    A= str(x1, y1)
+TypeError: str() argument 'encoding' must be str, not float
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-dggtk75u\main.py", line 5, in <module>
+    A= str(x1, y1)
+TypeError: str() argument 'encoding' must be str, not float
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-ba7p58u3\main.py", line 5, in <module>
+    A= str(x1, y1)
+TypeError: str() argument 'encoding' must be str, not float
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-surht9hu\main.py", line 5, in <module>
+    A= str(x1, y1)
+TypeError: str() argument 'encoding' must be str, not float
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-z_7ve2lu\main.py", line 5, in <module>
+    A= str(x1, y1)
+TypeError: str() argument 'encoding' must be str, not float
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-4nu0x8bs\main.py", line 5, in <module>
+    A= str(x1, y1)
+TypeError: str() argument 'encoding' must be str, not float
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-uojx5bbr\main.py", line 5, in <module>
+    A= str(x1, y1)
+TypeError: str() argument 'encoding' must be str, not float
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-qvo_64dr\main.py", line 5, in <module>
+    A= str(x1, y1)
+TypeError: str() argument 'encoding' must be str, not float
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-kvf1a73o\main.py", line 5, in <module>
+    A= str(x1, y1)
+TypeError: str() argument 'encoding' must be str, not float
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-90_nkbty\main.py", line 5, in <module>
+    A= str(x1, y1)
+TypeError: str() argument 'encoding' must be str, not float

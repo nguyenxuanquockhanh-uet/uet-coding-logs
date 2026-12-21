@@ -1,0 +1,20 @@
+=== #1 ===
+A(x1, y1) nam tren duong tron
+=== #2 ===
+A(x1, y1) nam tren duong tron
+=== #3 ===
+A(x1, y1) nam ngoai duong tron
+=== #4 ===
+A(x1, y1) nam ngoai duong tron
+=== #5 ===
+A(x1, y1) nam trong duong tron
+=== #6 ===
+A(x1, y1) nam tren duong tron
+=== #7 ===
+A(x1, y1) nam tren duong tron
+=== #8 ===
+A(x1, y1) nam tren duong tron
+=== #9 ===
+A(x1, y1) nam ngoai duong tron
+=== #10 ===
+A(x1, y1) nam ngoai duong tron

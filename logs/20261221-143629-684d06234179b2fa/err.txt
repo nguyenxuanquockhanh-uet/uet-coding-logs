@@ -1,0 +1,100 @@
+=== #1 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-s2zar676\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #2 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-917y7qa4\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #3 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-n1755jht\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #4 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-1jjud6yo\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #5 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-lnkx49ml\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #6 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-qqebnlc6\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #7 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-fuu4zshv\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #8 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-vo5ondcb\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #9 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-0oq4x0hf\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #10 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-jjramjyx\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #11 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-v5f0_alq\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #12 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-7lam60k6\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #13 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-v1ve84d3\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #14 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-5d3zgj77\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #15 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-zvflrmnb\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #16 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-m4xto_wn\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #17 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-5lvk_9nh\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #18 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-7q22y0s5\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #19 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-z748lonf\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #20 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-dpvc414y\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?

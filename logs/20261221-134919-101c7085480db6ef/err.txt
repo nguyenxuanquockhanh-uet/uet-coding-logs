@@ -1,0 +1,24 @@
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-qk0att7p\main.py", line 10, in <module>
+    print("A","(",A,")","nam ngoai duong tron")
+                  ^
+NameError: name 'A' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-so0zdayx\main.py", line 10, in <module>
+    print("A","(",A,")","nam ngoai duong tron")
+                  ^
+NameError: name 'A' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-r5pj05zs\main.py", line 10, in <module>
+    print("A","(",A,")","nam ngoai duong tron")
+                  ^
+NameError: name 'A' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-0yn4g6a_\main.py", line 10, in <module>
+    print("A","(",A,")","nam ngoai duong tron")
+                  ^
+NameError: name 'A' is not defined

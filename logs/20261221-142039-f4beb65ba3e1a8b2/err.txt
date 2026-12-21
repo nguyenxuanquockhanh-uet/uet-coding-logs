@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-udrktkx7\main.py", line 11, in <module>
+    if n % i==0 and hopso(i):
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-5vcdc0gw\main.py", line 11, in <module>
+    if n % i==0 and hopso(i):
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-jj2jff92\main.py", line 11, in <module>
+    if n % i==0 and hopso(i):
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-a3lpc90l\main.py", line 11, in <module>
+    if n % i==0 and hopso(i):
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-3jnhqum_\main.py", line 11, in <module>
+    if n % i==0 and hopso(i):
+       ~~^~~
+ZeroDivisionError: division by zero

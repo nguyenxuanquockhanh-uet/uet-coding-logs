@@ -1,0 +1,20 @@
+=== #1 ===
+A( 3.00 4.00 ) nam tren duong tron
+=== #2 ===
+A( 0.00 5.00 ) nam tren duong tron
+=== #3 ===
+
+=== #4 ===
+
+=== #5 ===
+
+=== #6 ===
+A( 4.75 2.50 ) nam tren duong tron
+=== #7 ===
+A( 0.60 0.80 ) nam tren duong tron
+=== #8 ===
+A( -3.50 -4.50 ) nam tren duong tron
+=== #9 ===
+
+=== #10 ===
+

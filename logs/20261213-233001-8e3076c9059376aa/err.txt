@@ -1,6 +1,0 @@
-=== #5 ===
-Traceback (most recent call last):
-  File "C:\Users\HP\AppData\Local\Temp\py-run-k6za9_ys\main.py", line 2, in <module>
-    list2 = list(map(int, input().split()))
-                          ~~~~~^^
-EOFError: EOF when reading a line

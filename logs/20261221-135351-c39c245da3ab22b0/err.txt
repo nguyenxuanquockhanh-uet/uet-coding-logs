@@ -1,0 +1,54 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-2pi93bcy\main.py", line 16, in <module>
+    print(sothanthiet(a, b))
+          ~~~~~~~~~~~^^^^^^
+  File "C:\Users\HP\AppData\Local\Temp\py-run-2pi93bcy\main.py", line 13, in sothanthiet
+    return false
+           ^^^^^
+NameError: name 'false' is not defined. Did you mean: 'False'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-77k8wg0d\main.py", line 16, in <module>
+    print(sothanthiet(a, b))
+          ~~~~~~~~~~~^^^^^^
+  File "C:\Users\HP\AppData\Local\Temp\py-run-77k8wg0d\main.py", line 13, in sothanthiet
+    return false
+           ^^^^^
+NameError: name 'false' is not defined. Did you mean: 'False'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-9gilqn0u\main.py", line 16, in <module>
+    print(sothanthiet(a, b))
+          ~~~~~~~~~~~^^^^^^
+  File "C:\Users\HP\AppData\Local\Temp\py-run-9gilqn0u\main.py", line 13, in sothanthiet
+    return false
+           ^^^^^
+NameError: name 'false' is not defined. Did you mean: 'False'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-6jn6rg6e\main.py", line 16, in <module>
+    print(sothanthiet(a, b))
+          ~~~~~~~~~~~^^^^^^
+  File "C:\Users\HP\AppData\Local\Temp\py-run-6jn6rg6e\main.py", line 13, in sothanthiet
+    return false
+           ^^^^^
+NameError: name 'false' is not defined. Did you mean: 'False'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-joh66p95\main.py", line 16, in <module>
+    print(sothanthiet(a, b))
+          ~~~~~~~~~~~^^^^^^
+  File "C:\Users\HP\AppData\Local\Temp\py-run-joh66p95\main.py", line 13, in sothanthiet
+    return false
+           ^^^^^
+NameError: name 'false' is not defined. Did you mean: 'False'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-cjnumv_q\main.py", line 16, in <module>
+    print(sothanthiet(a, b))
+          ~~~~~~~~~~~^^^^^^
+  File "C:\Users\HP\AppData\Local\Temp\py-run-cjnumv_q\main.py", line 13, in sothanthiet
+    return false
+           ^^^^^
+NameError: name 'false' is not defined. Did you mean: 'False'?

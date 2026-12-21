@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-c1tnucn7\main.py", line 10
+    print(A(x1, y1) nam trong duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #2 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-7g6wej1x\main.py", line 10
+    print(A(x1, y1) nam trong duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #3 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-7gc3khn1\main.py", line 10
+    print(A(x1, y1) nam trong duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #4 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-6p4iaaly\main.py", line 10
+    print(A(x1, y1) nam trong duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #5 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-jeg1_eik\main.py", line 10
+    print(A(x1, y1) nam trong duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #6 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-v_c1qzsx\main.py", line 10
+    print(A(x1, y1) nam trong duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #7 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-5mshxxpx\main.py", line 10
+    print(A(x1, y1) nam trong duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #8 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-tbxq9uag\main.py", line 10
+    print(A(x1, y1) nam trong duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #9 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-6o7cct3j\main.py", line 10
+    print(A(x1, y1) nam trong duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #10 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-v6q50dqb\main.py", line 10
+    print(A(x1, y1) nam trong duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?

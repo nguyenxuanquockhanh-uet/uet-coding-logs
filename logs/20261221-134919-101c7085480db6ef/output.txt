@@ -1,0 +1,12 @@
+=== #1 ===
+A(x1, y1) nam tren duong tron
+=== #2 ===
+A(x1, y1) nam tren duong tron
+=== #5 ===
+A(x1, y1) nam trong duong tron
+=== #6 ===
+A(x1, y1) nam tren duong tron
+=== #7 ===
+A(x1, y1) nam tren duong tron
+=== #8 ===
+A(x1, y1) nam tren duong tron

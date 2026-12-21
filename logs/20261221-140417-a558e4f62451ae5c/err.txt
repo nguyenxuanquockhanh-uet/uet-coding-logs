@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-_budwixd\main.py", line 6, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\HP\AppData\Local\Temp\py-run-_budwixd\main.py", line 3, in hamming_distance
+    return bin(x^y).point(x,y)
+           ^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'point'. Did you mean '.count' instead of '.point'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-_vbhy2eb\main.py", line 6, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\HP\AppData\Local\Temp\py-run-_vbhy2eb\main.py", line 3, in hamming_distance
+    return bin(x^y).point(x,y)
+           ^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'point'. Did you mean '.count' instead of '.point'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-fwtsuqra\main.py", line 6, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\HP\AppData\Local\Temp\py-run-fwtsuqra\main.py", line 3, in hamming_distance
+    return bin(x^y).point(x,y)
+           ^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'point'. Did you mean '.count' instead of '.point'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-q8rui905\main.py", line 6, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\HP\AppData\Local\Temp\py-run-q8rui905\main.py", line 3, in hamming_distance
+    return bin(x^y).point(x,y)
+           ^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'point'. Did you mean '.count' instead of '.point'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-kvz7cc53\main.py", line 6, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\HP\AppData\Local\Temp\py-run-kvz7cc53\main.py", line 3, in hamming_distance
+    return bin(x^y).point(x,y)
+           ^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'point'. Did you mean '.count' instead of '.point'?

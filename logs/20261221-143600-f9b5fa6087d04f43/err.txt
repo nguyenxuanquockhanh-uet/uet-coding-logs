@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-jpgaw_au\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #2 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-nir0f0qh\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #3 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-hr38t9a1\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #4 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-vejl4lfp\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #5 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-sb9j8n_p\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #6 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-dkkzhmyc\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #7 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-fje2oei7\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #8 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-qzwfvt9d\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #9 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-f_trg8mr\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #10 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-qk_79x43\main.py", line 9
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
